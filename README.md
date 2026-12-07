@@ -1,25 +1,17 @@
-Building automated trading systems is not just a programming problem. I am a Quantitative Developer with 8 years of active market experience, focused on turning trading logic into systematic, validated, and executable systems from research to live execution.
+# José Acosta | Quantitative Developer
 
-I work at the intersection of trading and software engineering: translating market ideas into explicit rules, developing research and backtesting workflows, testing strategies against data they were not developed on, and engineering the execution layer needed to operate them in live markets.
+I build Python tools for systematic trading through **AJ Trading Systems**. I've traded since 2018 and focus on turning market ideas into testable rules, reproducible backtests, and software designed around execution and risk constraints.
 
-My approach is deliberately practical. A strategy is not considered robust simply because it produces an attractive backtest.
+[Portfolio](https://ajtradingsystems.com/) · [LinkedIn](https://www.linkedin.com/in/jacosta-ve/)
 
-I focus on understanding how performance behaves when the assumptions change: out-of-sample testing, walk-forward validation, sensitivity analysis, realistic transaction costs, slippage, execution constraints, and risk management.
+## Selected projects
 
-My work includes:
+| Project | What it demonstrates |
+| --- | --- |
+| [chartpy](https://github.com/thedatawithjose/chartpy) | Real-time Binance market data ingestion, order book reconstruction, and a Python engine for indicators and strategies. |
+| [Financial Data Pipeline](https://github.com/thedatawithjose/Financial-Data-Pipeline) | A modular ETL pipeline for extracting, validating, transforming, and storing financial market data. |
+| [EDGAR SEC Parser](https://github.com/thedatawithjose/edgar-sec-parser) | Parsing heterogeneous SEC filings and normalizing the results for downstream analytics. |
 
-• Systematic Strategy Development Turning discretionary trading logic and research hypotheses into explicit, testable rules and automated strategies.
+## How I validate trading ideas
 
-• Quantitative Research & Backtesting Building research workflows to evaluate strategy behavior under realistic market and execution assumptions.
-
-• Validation & Robustness  Using out-of-sample testing, walk-forward analysis, and sensitivity testing to distinguish potentially persistent behavior from results that may be dependent on a particular sample or set of assumptions.
-
-• Automated Execution Developing trading systems designed to translate validated strategy logic into reliable live execution.
-
-• Risk & Capital Protection Integrating position sizing, drawdown controls, execution safeguards, and failure conditions directly into the system.
-
-My experience spans futures, FX, crypto, and equities, with a particular focus on the practical problems that appear when a trading idea has to move beyond a chart or spreadsheet and become a functioning system.
-
-I am interested in working with proprietary trading firms, systematic trading teams, algorithmic trading groups, trading technology companies, and other market-focused teams where practical market knowledge and software engineering can create value.
-
-The goal is straightforward: build trading systems that can be researched rigorously, tested honestly, and engineered to operate in the real world.
+I define entry, exit, and risk rules before backtesting. I use out-of-sample and walk-forward tests, check sensitivity to parameter changes, and account for trading costs, slippage, and execution constraints.
